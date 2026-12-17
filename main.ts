@@ -550,3 +550,4 @@ const png = Buffer.concat([
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.png", png);
 console.log(`wrote /output/entry.png (${png.length} bytes, ${OUT}x${OUT})`);
+// the cat remains undefeated by mornings
